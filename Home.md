@@ -10,4 +10,4 @@ About CIDA | Impact-Time Tables | Technical stuff
 Introduction - General information about Cida | Used as an Appendix to CIDA. It contains all (30) tables used by CIDA's fuzzy system to calculate the fuzzy, time-based Impact membership sets for each Critical infrastructure  | Guide and simple FAQ for setting up the Eclipse project
 
 
-For any further information or bug report, [Contact us here](https://www.google.com).
+For any further information or bug report, [Contact us here](https://github.com/geostergiop/CIDA/wiki/Contact-us).
