@@ -7,7 +7,7 @@ Membership sets are dynamically created for each Critical Infrastructure during 
 ***
 
 `RULEBLOCK No1`  
-        `// Use 'min' for 'and' (also implicit use 'max')`  
+        `// Use 'min' for 'and' (also implicit use 'max'`  
         `// for 'or' to fulfill DeMorgan's Law)`  
 	`AND : MIN;`  
 	`// Use 'min' activation method`  
