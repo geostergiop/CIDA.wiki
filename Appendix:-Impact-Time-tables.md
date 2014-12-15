@@ -6,7 +6,7 @@ Tables below reference all possible combinations of impact, time point and growt
 
 ***
 
-### Exponential (Fast evolution) Tables
+### Exponential Tables
 
 ![](https://github.com/geostergiop/CIDA/blob/master/CIPTIMEFL/impact_tables/exponent.jpg)
 
@@ -18,6 +18,6 @@ Tables below reference all possible combinations of impact, time point and growt
 
 ***
 
-### Logarithmic (Slow evolution) Tables
+### Logarithmic Tables
 
 ![](https://github.com/geostergiop/CIDA/blob/master/CIPTIMEFL/impact_tables/logarithmic.jpg)
