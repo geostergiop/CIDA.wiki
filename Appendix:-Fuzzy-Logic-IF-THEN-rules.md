@@ -1,4 +1,5 @@
-Fuzzy sets along with linguistic IF-THEN rules are used to calculate the fuzzy value of the expected time-based impact value. Rules are usually expressed in the form: `IF variable IS property THEN action`. 
+Fuzzy sets along with linguistic IF-THEN rules are used to calculate the fuzzy value of the expected time-based impact value. Rules are usually expressed in the form:
+`IF variable IS property THEN action`. 
 
 Initially a processing stage invokes the appropriate IF-THEN rules and generates a result for each rule. Then these results are combined to output a set of truth values. Each IF-THEN result is, essentially, a membership function and truth value controlling the output set, i.e. the linguistic variables impact and time. 
 
