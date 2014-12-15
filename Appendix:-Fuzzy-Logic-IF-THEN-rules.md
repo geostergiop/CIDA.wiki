@@ -19,22 +19,27 @@ Membership sets are dynamically created for each Critical Infrastructure during 
 	`RULE 2 : IF Impact IS Very_High AND Time IS Medium THEN Impact_T is High;`
 	`RULE 3 : IF Impact IS Very_High AND Time IS Late THEN Impact_T is Very_High;`
 	`RULE 4 : IF Impact IS Very_High AND Time IS Very_Late THEN Impact_T is Very_High;`
+
 	`RULE 5 : IF Impact IS High AND Time IS Early THEN Impact_T is Medium;`
 	`RULE 6 : IF Impact IS High AND Time IS Medium THEN Impact_T is Medium;`
 	`RULE 7 : IF Impact IS High AND Time IS Late THEN Impact_T is High;`
 	`RULE 8 : IF Impact IS High AND Time IS Very_Late THEN Impact_T is High;`
+
 	`RULE 9 : IF Impact IS Medium AND Time IS Early THEN Impact_T is Low;`
 	`RULE 10 : IF Impact IS Medium AND Time IS Medium THEN Impact_T is Medium;`
 	`RULE 11 : IF Impact IS Medium AND Time IS Late THEN Impact_T is Medium;`
 	`RULE 12 : IF Impact IS Medium AND Time IS Very_Late THEN Impact_T is Medium;`
+
 	`RULE 13 : IF Impact IS Low AND Time IS Early THEN Impact_T is Very_Low;`
 	`RULE 14 : IF Impact IS Low AND Time IS Medium THEN Impact_T is Very_Low;`
 	`RULE 15 : IF Impact IS Low AND Time IS Late THEN Impact_T is Low;`
 	`RULE 16 : IF Impact IS Low AND Time IS Very_Late THEN Impact_T is Low;`
+
 	`RULE 17 : IF Impact IS Very_Low AND Time IS Early THEN Impact_T is Very_Low;`
 	`RULE 18 : IF Impact IS Very_Low AND Time IS Medium THEN Impact_T is Very_Low;`
 	`RULE 19 : IF Impact IS Very_Low AND Time IS Late THEN Impact_T is Very_Low;`
 	`RULE 20 : IF Impact IS Very_Low AND Time IS Very_Late THEN Impact_T is Very_Low;` 
+
 `END_RULEBLOCK`
 
 ***
