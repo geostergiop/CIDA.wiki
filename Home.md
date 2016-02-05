@@ -2,6 +2,8 @@ Welcome to **CIDA** - a Critical Infrastructure Dependency Analysis tool develop
 
 This wiki is used as a reference to documentation and data used by CIDA. It is intended for users trying to work and understand the methodology behind CIDA. If this is your first time hearing about Snowplow, we recommend starting with the Basics page.
 
+To access the journal publications concerning the CIDA tool, please refer to the [Publications](https://github.com/geostergiop/CIDA/wiki/Publications) section.
+
 ### Quick Links
 
 About CIDA | Impact-Time Tables | Linguistic rules | Technical stuff
