@@ -1,4 +1,4 @@
-Welcome to **CIDA** - a Critical Infrastructure Dependency Analysis tool developed by the Information Security & Critical Infrastructure Protection (InfoSec) Lab, Dept. of Informatics, Athens Univ. of Economics & Business (GR).
+Welcome to **CIDA** - a _Critical Infrastructure Dependency Analysis_ tool developed by the Information Security & Critical Infrastructure Protection (InfoSec) Lab, Dept. of Informatics, Athens Univ. of Economics & Business (GR).
 
 This wiki is used as a reference to documentation and data used by CIDA. It is intended for users trying to work and understand the methodology behind CIDA. If this is your first time hearing about Snowplow, we recommend starting with the Basics page.
 
